@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .gallery {
+          display: flex;
+          gap: 20px;
+          text-align: center;
+
+        }
+        /* .image-card {
+          text-align: center;
+        } */
+        img {
+          width: 100%;
+          height: auto;
+          border: 1px solid #ccc;
+          border-radius: 8px;
+        }
+    </style>
+    
+    
+    
+</head>
+<body>
+    <div class="gallery" id="imageGallery"></div>
+    
+    <script>
+      const images = [
+        { src: 'image 1.png', caption: 'Straight top lace short bod with bangs<br/>Wig-#2 chocolate brown', price: '219.99' },
+        { src: 'image 1.png', caption: '1 Bundle of our Brazilian hair Extensions', price: '129.99' },
+        { src: 'image 1.png', caption: 'Raw platinum white curly wig', price: '229.99' },
+        { src: 'image 1.png', caption: 'Raw platinum white curly wig', price: '229.99' }
+      ];
+    
+      const gallery = document.getElementById('imageGallery');
+    
+      images.map(image => {
+        const container = document.createElement('div');
+        const item = document.createElement('div');
+        item.innerHTML = `
+            <h3>${image.src}</h3>
+            <p>${image.caption}</P
+            <p>From $${image.price}</p>
+        `;
+    
+        const img = document.createElement('img');
+        img.src = image.src;
+        img.alt = image.caption;
+    
+        const caption = document.createElement('p');
+        caption.textContent = image.caption;
+    
+        container.appendChild(img);
+        // container.appendChild(caption);
+        container.appendChild(item);
+        gallery.appendChild(container);
+      });
+    </script>
+</body>
+</html>

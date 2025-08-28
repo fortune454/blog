@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Login Form</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #74ebd5, #9face6);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .login-box {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+      width: 320px;
+    }
+
+    .login-box h2 {
+      text-align: start;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .login-box hr {
+      width: 100%;
+      margin-bottom: 15px;
+      margin-top: 15px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      color: #555;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+
+    }
+
+    .box {
+      display: flex;
+      justify-content: space-between;
+      gap: 5px;
+      padding: 0;
+      margin-bottom: 10px;
+    }
+
+    .check {
+      margin-right: 10px;
+      cursor: pointer;
+      width: 20px;
+      height: 20px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+
+    .login-btn {
+      width: 100%;
+      padding: 10px;
+      background-color: #007BFF;
+      border: none;
+      border-radius: 6px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .login-btn:hover {
+      background-color: #0056b3;
+    }
+
+    a {
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="login-box">
+    <h2>Login</h2>
+    <hr>
+    <form id="loginForm">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" />
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" />
+      </div>
+      <div class="box">
+        <input type="checkbox" class="check" id="rememberMe" />
+        <p>Remember Me</p>
+        <button type="submit" class="login-btn">Login</button>
+      </div>
+      <hr>
+      <a href="#">Forget Password?</a>
+    </form>
+  </div>
+
+  <script>
+    const users = [
+      { username: "alice", password: "alice123" },
+      { username: "bob", password: "bob456" },
+      { username: "charlie", password: "charlie789" },
+      { username: "jackson", password: "jack123" },
+      { username: "johnny", password: "johnny345" },
+      { username: "peterson", password: "peter345", },
+      { username: "emily", password: "password123", },
+      { username: "nicholas", password: "pass123", }
+    ];
+
+
+    document.getElementById('loginForm').addEventListener('submit',
+      function (loginForm) {
+
+        const username = document.getElementById('username').value;
+        const password = document.getElementById('password').value;
+
+
+        const user = users.find(u => u.username === username);
+
+        if (!user) {
+          alert("User not found");
+        } else if (user.password !== password) {
+          alert("Wrong password");
+        } else {
+          alert("Login successful");
+        }
+      });
+
+  </script>
+
+</body>
+
+</html>

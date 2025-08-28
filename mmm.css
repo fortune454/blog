@@ -1,0 +1,19 @@
+.fixed{
+    margin:2px;
+    padding:5px;
+    color:blue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: larger;
+
+}
+button{
+    background: black;
+    border-radius: 10px;
+    
+}
+
+.clickme{
+    color:whitesmoke;
+    padding:5px;
+    margin:5px;
+}

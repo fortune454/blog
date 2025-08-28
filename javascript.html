@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javaclass</title>
+</head>
+<body>
+    <script>
+
+        // let teacher = ["Mr Luis","Mr Peter","Mrs Dorcas"]
+        // console.log(teacher)
+        
+        let mrluis = {
+            firstname:"luis",
+            lastname:"Nicholas",
+            subject:"English",
+            age:26,
+            experience:10,
+            isOldEnough:"true",
+            isMarried:"false",
+            student:["John", "Paul", "Matthew", "Susan", "Sarah",],
+        }
+
+        // let student = []
+        // console.log(student);
+
+        
+        let mrpeter = {
+            firstname:"peter",
+            lastname:"Johnson",
+            subject:"Mathematics",
+            age:33,
+            experience:10,
+            isOldEnough:"true",
+            isMarried:"true",
+            student:["philips","David","Samuel","James","Deborah",],
+        }
+
+
+        let mrsdorcas = {
+            firstname:"Dorcas",
+            lastname:"Katasuke",
+            age:30,
+            experience:10,
+            isOldEnough:true,
+            isMarried:true,
+            student:["Abrah","Moses","Kogi","Lola","Mark",],
+        }
+
+        const teachers = [mrluis, mrpeter, mrsdorcas]
+        console.log(teachers)
+
+
+
+
+
+
+        // FUNCTIONS
+
+        function calculation(num1, num2, num3, num4){
+            let sum = num1 + num2;
+            let minus = num3 - num4;
+            let product = sum * minus; 
+            console.log(`the sum of ${num1} and ${num2} is ${sum}`)
+            console.log(`the value of the subtraction of ${num3} and ${num4} is ${minus}`)
+            console.log(`the product of ${sum} and ${minus} is ${product}`)
+        }
+
+        calculation(10, 10, 20, 40);
+
+        let temperature = 40
+
+        if (temperature < 24) {
+            console.log("it is cold")
+        } else if (temperature > 24 && temperature < 32) {
+            console.log("it is warm")
+        } else{
+            console.log("it is hot")
+        }
+
+        // function greetme() {
+        //     let name = prompt(`tell me your name`);
+        //     console.log(`Hello there ${name}`)
+        // }
+
+        function greetme() {
+            let name = prompt(`What is your name`); 
+            console.log(`my name is ${name}`) 
+
+
+            let temperature = prompt(`Tell me the temperature`);
+            console.log(`the temperature is ${temperature}`)
+        }
+
+        greetme();
+
+
+        // Array and Methods
+
+        const button = document.getElementById("click")
+        const nobutton = document.querySelector(".noClick")
+
+        function handleClick(){
+            alert("you clicked the button")
+        }
+
+        function handleNoClick() {
+            alert("you didnt click the button")
+        }
+
+        button.addEventListener("click", handleClick)
+        nobutton.addEventListener("click", handleNoClick)
+
+        // MAPPING
+        const alphabet = ['A', 'B', 'C', 'D', 'E']
+         alphabet.map((alphabet) => {
+            // console.log(alphabet)
+            document.getElementById('alphabet').innerHTML += ``
+         })
+
+         const box = document.getElementById('')
+         const redbutton = document.getElementById('')
+         const greenbutton = document.getElementById('')
+         const bluebutton = document.getElementById('')
+
+         redbutton.addEventListener('click', () => {
+            box.classList.remove('green')
+            box.classList.remove('blue')
+            box.classList.add('red');
+         })
+
+         greenbutton.addEventListener('click', () => {
+            box.classList.remove('blue');
+            box.classList.remove('red');
+            box.classList.add('green')
+         })
+
+         bluebutton.addEventListener('click', () => {
+            box.classList.remove('green');
+            box.classList.remove('red');
+            box.classList.add('blue')
+         }) 
+
+         login.addEventListener("click", () => {
+            const emailvalue = email.value;
+            const passwordvalue = password.value;
+
+            const user = data.find(user => {
+                user.email === emailValue
+            });
+
+            if (!user) {
+                alert("User not found");
+                return;
+            } 
+
+            if (user.password !== passwordValue) {
+                alert("Wrong password");
+                return;
+            } else if (user.password === passwordValue) {
+                alert("Login successful");
+            } else {
+                alert('Login failed');
+            }
+         })
+
+    </script>
+</body>
+</html>

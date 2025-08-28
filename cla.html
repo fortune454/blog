@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>work</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+    <div class="">
+        <div class="w-full">
+            <div class="block mx-auto my-6 py-6 px-6">
+                <select id="users" class="border-2 w-[15%] rounded-md">
+                    <option selected disabled>Select a user</option>
+                    <option value="Matthew">Matthew</option>
+                    <option value="Peter">Peter</option>
+                    <option value="Paul">Paul</option>
+                    <option value="John">John</option>
+                </select>
+                <button id="verify" class="bg-purple-700 rounded-md border-4 w-[10%] text-white">check</button>
+                <h2 id="output"></h2>
+            </div>
+            
+        </div>
+    </div>
+   
+    <script>
+        //    // MAPPING
+        //    const alphabet = ['A for Apple', 'B for Ball', 'C for Car', 'D for Dog', 'E for Egg', 'F for Fish']
+        // //  alphabet.map((alphabet) => {
+        // //     console.log(alphabet)
+        // //  })
+
+
+        //  alphabet.map((alpahbet) => {
+        //     document.getElementById('card').innerHTML += `
+        //         <div class="pt-3  rounded-md border border-gray-300 items-center text-md w-[300px] h-[100px] text-center text-2xl mx-auto">${alpahbet}</div>
+        //     `
+        //  })
+        const objects = [
+            {
+                name: 'Matthew',
+                IsAdmin: false
+            },
+            {
+                name: 'Peter',
+                IsAdmin: true
+            },
+            {
+                name: 'Paul',
+                IsAdmin: false
+            },
+            {
+                name: 'John',   
+                IsAdmin: true
+            }
+        ]
+
+
+        const selecteduser = document.getElementById('users');
+        const button = document.getElementById('verify');
+        const output = document.getElementById('output');
+
+      
+        function marchingadmin() {
+        const user = selecteduser.value;
+
+            if(!user) {
+                output.textContent = 'please select a user';
+                return;
+            }
+  
+            const marchingadmin = objects.find(object => object.name.toLowerCase() === user.toLowerCase());
+            if(marchingadmin) {
+                if(marchingadmin.IsAdmin === true) {
+                    output.textContent = `${user} is an admin`
+                } else if(marchingadmin.IsAdmin === false) {
+                    output.textContent = `${user} is not an admin`
+                }
+            }
+        }
+
+        button.addEventListener('click', marchingadmin);
+
+
+
+
+    </script>
+</body>
+</html>

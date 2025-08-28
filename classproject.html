@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+    <div class="w-full">
+        <div class="mx-auto my-10 w-full h-[100%] space-y-4">
+            <h1 class="mx-auto w-[15%] text-xl text-black">Movie Ticket Booking</h1>
+            <div class=" w-[45%] mx-auto">
+               <form class="block mx-auto w-full">
+                <label 
+                    for="movieselect" 
+                    class="block text-md text-black">
+                    Choose a movie
+                </label>
+                <select name="movieselect" id="movieselect" class="border border-gray-300 mx-auto py-2 px-2 my-5 w-full rounded-md focus:outline-none">
+                    <option selected disabled>select a movie</option>
+                    <option value="12">Avengers</option>
+                    <option value="10">inside out</option>
+                    <option value="12">Marvel</option>
+                    <option value="20">Spider man</option>
+
+                </select>
+    
+                <label 
+                    for="Ticketprice"
+                    id="ticket" 
+                    class="block text-md text-black">
+                    Number of Tickets
+                </label>
+                <input 
+                    type="number" 
+                    placeh 
+                    id="ticket"
+                    min="1" 
+                    class="border border-gray-300 mx-auto py-2 px-2 my-5 w-full rounded-md focus:outline-none"
+                />
+                <button 
+                    type="button"
+                    id="calculate" 
+                    class="block w-full border-gray-800 bg-sky-300 py-2 px-2 my-3 rounded-xl cursor-pointer text-md">
+                    Calculate Price
+                </button>
+
+                <p class="text-md text-gray-600 text-center my-8 border-gray-300">Total Price:<span>$48.00</span></p>
+               </form>
+
+               <script>
+                const movie = document.getElementById("movieselect")
+                const tickets = document.getElementById("ticket")
+                const button = document.getElementById("calculate")
+
+                function calculateprice() {
+                    const movieselect = number(movies.value);
+                    const totalticket = number(tickets.value);
+                    
+                    if (!movieselect || !totalticket) {
+                        alert("please select a movie ")
+                    }
+                    
+                    const totalprice = movieselect * totalticket;
+                    console.log(totalprice);
+                    document.getElementById("totalprice").textcontent = totalprice;
+
+                }
+
+                calculate.addEventListener("click", calculateprice)
+
+               </script>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

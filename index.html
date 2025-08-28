@@ -1,0 +1,96 @@
+<doctype>
+    <html>
+        <head>
+            <style>
+
+                * {
+                    margin:0px;
+                    padding:0px;
+                    box-sizing: border-box;
+                }
+
+                .container {
+                    display: grid;
+                    grid-template-columns: repeat(3, 1fr);
+                    gap:15px;
+                    border-radius: 15px;
+                    margin:15px;
+                }
+
+                .container div{
+                    background:white;
+                    padding: 15px;
+                }
+               
+
+                .five{
+                    grid-column: span 2;
+                    color:red;
+                }
+
+                .one{
+                    grid-column: span 3;
+                    color:black;
+                    text-align: center;
+                
+                }
+                .two{
+                    background: white !important;
+                    color: black;
+                }
+                .flex{
+                    display:flex;
+                    justify-content: space-between;
+                    padding: 15px;
+                    border: 20px;
+                    align-items: center;
+                    background: white;
+                }
+
+                img{
+                    max-width: 100%;
+                }
+                .five{
+                    color:black;
+                    background:white !important;
+                }
+
+            </style>
+        </head>
+        <body>
+            
+            <div class="container">
+                <div class="one">
+                    <h1> THIS IS THE HEADING</h1>
+                </div>
+                <div class="two">
+                    <h2>Excel</h2>
+                    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti, minus? Inventore ab magni officiis eos commodi sequi voluptates nemo at.</p>
+                </div>
+                <div class="three">
+                    <h2>Excel</h2>
+                    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti, minus? Inventore ab magni officiis eos commodi sequi voluptates nemo at.</p>
+                </div>
+                <div class="four">
+                    <h2>Excel</h2>
+                    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti, minus? Inventore ab magni officiis eos commodi sequi voluptates nemo at.</p>
+                </div>
+                <div class="five">
+                    <img src="image 1.png" alt="image"/>
+                    <h3>This is the Image</h3>
+                </div>
+                <div class="six">
+                    <h2>PowerPoint</h2>
+                    <p> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quae, eligendi possimus amet necessitatibus deleniti quis inventore magnam praesentium tempora eius soluta debitis delectus reiciendis id voluptas ex. Ducimus facere reprehenderit, expedita, veniam dicta optio atque repellendus rem vel iure dolores quaerat libero assumenda maiores repudiandae magni tempora corrupti consequatur numquam!</p>
+                    <img src="image 2.jpg" alt="image"/>
+                </div>
+            </div>
+            <div class="flex">
+               <a href="#">Website</a>
+               <a href="#">Trending</a>
+               <a href="#">Contact Us</a>
+               <a href="#">About Us</a>
+            </div>
+        </body>
+    </html>             
+</doctype>

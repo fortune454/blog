@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+</head>
+<body>
+
+    <style>
+        .box{
+            width: 100px;
+            height:100px;
+            background-color: blue;
+            /* position: relative; */
+            animation: name 5s infinite;
+            /* animation-duration: 5s;
+            animation-iteration-count: infinite; */
+        }
+        
+
+        @keyframes name{
+            0%{
+                /* background-position: 0%; left:0px; top:0px; */
+                border-radius: 5px;
+                transform: translate(0px, 0px);
+            }
+            25%{
+                /* background-position: 50%; left:200px; top:0px; */
+                border-radius: 15px;
+                transform: translate(200px, 0px);
+            }
+            50%{
+                /* background-position: 100%; left:200px; top:200px; */
+                border-radius: 30px;
+                transform: translate(200px, 200px);
+            }
+            75%{
+                /* background-position: 50%; left:0px; top:200px; */
+                border-radius: 50px;
+                transform: translate(0px, 200px);
+            }
+            100%{
+                /* background-position: 0%; left:0px; top:0px; */
+                   transform: translate(0px, 0px);
+            }
+        }
+    </style>
+
+    <div class="box"></div>
+</body>
+</html>

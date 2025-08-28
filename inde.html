@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+    <div class="w-full">
+        <div class="mx-auto my-10 w-full h-[100%] space-y-4">
+            <h1 class="mx-auto w-[10%] text-xl text-black text-center">Temperature Converter</h1>
+            <div class=" w-[45%] mx-auto">
+               <form class="block mx-auto w-full">
+                <label 
+                    for="celcuis" 
+                    class="block text-md text-black">
+                    Tempertaure in celcuis 
+                </label>
+                <!-- <select name="movieselect" id="movieselect" class="border border-gray-300 mx-auto py-2 px-2 my-5 w-full rounded-md focus:outline-none">
+                    <option selected disabled>select a movie</option>
+                    <option value="12">Avengers($12)</option>
+                    <option value="10">inside out($10)</option>
+                    <option value="12">Marvel($12)</option>
+                    <option value="20">Spider man($20)</option> -->
+                    <input 
+                    type="number" 
+                    id="celcuis"
+                    class="border border-gray-300 mx-auto py-2 px-2 my-5 w-full rounded-md focus:outline-none"
+                />
+
+                </select>
+    
+                <label 
+                    for="Fahrenheit"
+                    class="block text-md text-black">
+                    Temperature in Fahrenheit
+                </label>
+                <input 
+                    type="number"
+                    id="Fahrenheit" 
+                    class="border border-gray-300 mx-auto py-2 px-2 my-5 w-full rounded-md focus:outline-none"
+                />
+                <button 
+                    type="button"
+                    id="convert" 
+                    class="block mx-auto border-gray-800 bg-sky-300 py-2 px-2 my-3 rounded-xl cursor-pointer text-md">
+                    Convert 
+                </button>
+
+                <!-- <p class="text-md text-gray-600 text-center my-8 border-gray-300">Total Price:<span>$48.00</span></p> -->
+               </form>
+
+               <script>
+                const celciusinput = document.getElementById("celcius");
+                const Fahrenheitinput = document.getElementById("fehrenheit");
+                const convertbutton = document.getElementById("convert");
+                const resultinput = document.getElementById("result")
+
+                function convertbutton(){
+                    const celcuis = number(celciusinput.value);
+                    const fahrenheit = number(fahrenheitinut.value);
+
+                    if(!IsNaN(celcius) && fahrenheitinput.value === "") {
+                        const f = (celcuis * 9/5) + 32;
+                        fahrenheitinput.value = f;
+                        resultinput.value = `${celcuis}℃ = ${f}℉`;
+                    } else if (!IsNaN(fahrenheit) && celciusinput.value === "") {
+                        const c = (fahrenheit - 32) *5/9;
+                        celciusinput.value = c;
+                        resultinput.value = `${fahrenheit}℉ = ${c}℉`;
+                    } else {
+                        resultinput.value = "please enter a value"
+                    }
+                }
+
+                function resultinput(){
+                    celciusinput.value = "";
+                    fahrenheitinput.value = "";
+                    document.getElementById("result").textcontent =
+                }
+
+                convertbutton.addEventlistener("click",convertbutton)
+                 
+               </script>
+            </div>
+        </div>
+    </div>      
+</body>
+</html>

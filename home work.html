@@ -1,0 +1,89 @@
+<doctype>
+    <html>
+        <head>
+            <style>
+                *{
+                    box-sizing: border-box;
+                    margin: 0px;
+                    padding: 0px;
+                }
+                .element{
+                    width:100%;
+                    justify-content: center;
+                    /* background: greenyellow; */
+                    height:100%;
+                    text-align: center;
+                    padding-top: 50px;
+                    border:1px solid black;
+                    border-radius: 20px;
+                    /* margin:20px; */
+                }
+                 
+                .work{
+                    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                    font-size: 50px;
+                    text-align: center;
+                }
+
+                input{
+                    display: block;
+                    border:1px black solid;
+                    /* margin-left: auto;
+                    margin-right: auto; */
+                    margin:auto;
+                    border-radius: 10px;
+                    padding:15px;
+                    margin-top: 10px;
+                    transition: all(0.075, 0.82, 0.165, 1);
+                    width: 35%;
+                    background: white;
+                }
+                input::placeholder{
+                    font-size: 15px;
+                }
+
+                button{
+                    width:35%;
+                    padding:10px;
+                    margin-top: 10px;
+                    border-radius: 10px;
+                    background: black;
+                    cursor: pointer;
+                    color: gray;
+                    font-size: 15px;
+                }
+                input:hover{
+                    background:skyblue;
+                    duration: 200px;
+                    color:red;
+                }
+                button:hover{
+                    background: white;
+                    color:black;
+                }
+
+            </style>
+        </head>
+        <body>
+            <form class="element">
+                <h1 class="work">Welcome back</h1>
+                <h2>Please enter your details to sign in</h2>
+                <input text="First name" placeholder="First Name" id=""/>
+                <input text="Last name" placeholder="Last Name" id=""/>
+                <input type="email" placeholder="Email Address" id="Email Address"/>
+                <input type="Password" placeholder="Password" id="Password"/>
+                <button type="submit" class="button">Sign In</button>
+            </form>
+
+            <script>
+                const button = document.querySelector(".button")
+
+                function working() {
+                    alert("Mission Successful")
+                }
+
+                button.addEventListener("click", working)
+            </script>
+        </body>
+    </html>
+</doctype>

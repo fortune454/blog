@@ -1,0 +1,98 @@
+<doctype>
+    <html>
+        <head>
+            <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" />
+
+            <style>
+
+                .body{
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                }
+
+                .small{
+                    color: black;
+                    text-align:center;
+                    font-size: 100px;
+                }
+
+                .check{
+                    color: grey;
+                    font-size: 30px;
+                    text-align: center;
+                    height: 20px;
+                }
+
+                .big{
+                    display: flex;
+                    width: max-content;
+                    padding: 15px;
+                    border-radius: 28px;
+                    align-items: center;
+                    background: grey;
+                    transition: box-shadow 0.25s;
+                }
+
+                .search-input{
+                    font-size: 25px;
+                    color: black;
+                    outline: none;
+                    border: none;
+                    background: transparent;
+                    width:500px;
+                }
+                .search-input::placeholder{
+                    color: lightgrey;
+                }
+
+                .flex{
+                    color: black;
+                    gap:20px;
+                    display: flex;
+                    text-align: center;
+                }
+                .flex a{
+                    color: black;
+                    text-decoration: none;
+                    padding-bottom: 15px;
+                    text-align: center;
+                    border:hidden;
+
+                }
+                span{
+                    color: black;
+                    cursor: pointer;
+                }
+
+                
+
+
+            </style>
+
+        </head>
+        <body>
+
+        <h1 class="small"> Discover the World's top designers</h1>
+        <p class="check"> Explore work from the most talented and accomplished designers ready to take on your next project</p>
+        <form>
+            <div class="big"> 
+                <input class="search-input" type="search" placeholder="what are you looking for?" id="work"/>
+                <span class=" search-icon material-symbols-outlined">
+                    search
+                    </span>
+            </div>
+            <div class="flex">
+                <a href="#">trending search</a>
+                <a href="#">landing page</a>
+                <a href="#">e-commerce</a>
+                <a href="#">moblie app</a>
+                <a href="#">logo design</a>
+                <a href="#">icons</a>
+            </div>
+ 
+        </form>
+        </body>
+    </html>
+</doctype>

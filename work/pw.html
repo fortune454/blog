@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://kit.fontawesome.com/e872698510.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="w-full h-230 pt-3 bg-white">
+        <div class=" w-270 h-11 bg-gray-200 mx-7 my-5 px-5 rounded-full">
+            <header>
+                <nav class="flex justify-between gap-3 space-x-3 ">
+                    <div class="block text-black px-3">
+                        <h1 class="text-md font-semibold">ANANTARA</h1>
+                        <p class="uppercase text-xs">hotels & resorts</p>
+                    </div>
+
+                    <div class="space-x-2 text-gray-400 text-xs uppercase py-2">
+                        <a href="#">Home</a>
+                        <a href="#">About</a>
+                        <a href="#" class="text-black underline">The Resorts</a>
+                        <a href="#">Faq</a>
+                        <a href="#">Contact us</a>
+                    </div>
+
+                    <div class="relative">
+                        <input type="text" placeholder="Search here" class="bg-white mx-5 my-2 rounded-full px-2 placeholder:text-gray-400 placeholder:text-sm focus:outline-none"/>
+                        <i class="fa-regular fa-magnifying-glass absolute top-2 right-5.5 py-3 px-3 cursor-pointer rounded-full bg-white text-black"></i>
+                    </div>
+
+                    <div>
+                        <!-- <img src="" alt="" class="bg-cover rounded-full mx-3 my-3"/> -->
+                        <div class="">
+                        <p class="text-sm">Eugene Mendes</p>
+                        <p class="text-xs text-gray-400">350 Points</p>
+                        </div>
+                    </div>
+                </nav>
+            </header>
+        </div>
+
+
+        <div class="w-270 h-200 bg-red-500 mx-6 bg-center bg-cover relative rounded-xl" style="background-image: url('/images/hotels.webp');">
+            <div class="absolute top-10 left-10">
+                <h2 class="text-5xl text-white my-3">You Have Questions,<br/>We Have Answer</h2>
+                <p class="text-sm text-white">Lorem ipsum dolor sit amet, consectetur adipisicing,<br/> elit. Dolore, culpa id tempora excepture praesentium <br/>nemo ut dicta.
+            </div>
+
+            <div class="absolute top-10 right-4 bg-gray-100 h-180 w-110 rounded-xl">
+                <form>
+                    <h2 class="px-2 my-2 mx-2 text-gray-600 text-xl font-semibold">Tell Us What You Need</h2>
+                    <p class="px-2 mx- pb-2 text-sm text-gray-300">Our team is ready to assist you with every detail, big or small.</p>
+                    <input type="text" placeholder="First Name" class="px-2 ml-2 py-1 my-4 border-2 border-gray-300 rounded-full focus:outline-none text-gray-500 placeholder:text-gray-300"/>
+                    <input type="text" placeholder="Last Name" class="px-2 ml-2 py-1 border-2 border-gray-300 my-4 rounded-full focus:outline-none text-gray-500 placeholder:text-gray-300"/>
+                    <input type="text" placeholder="Country" class="px-2 ml-2 py-1 border-2 border-gray-300 mb-4 rounded-full focus:outline-none text-gray-500 placeholder:text-gray-300"/>
+                    <input type="text" placeholder="Phone Number" class="px-2 ml-2 py-1 border-2 border-gray-300 mb-4 rounded-full focus:outline-none text-gray-500 placeholder:text-gray-300"/>
+                    <input type="Email" placeholder="Email Address" id="email" class="w-104 px-2 ml-2 py-1 border-2 border-gray-300 focus:outline-none text-gray-500 rounded-full placeholder:text-gray-300"/>
+
+                    <h2 class="mt-8 mx-5 text-lg text-gray-600">Type of Inquary</h2>
+                   <div class="flex mx-3 my-3">
+                    <p class="border-2 text-gray-300 border-gray-300 p-2 m-1 px-2 text-xs rounded-full">Booking</p>
+                    <p class="border-2 text-black bg-gray-400 border-gray-300 p-2 m-1 text-xs rounded-full">General</p>
+                    <p class="border-2 text-gray-300 border-gray-300 p-2 m-1 px-2 text-xs rounded-full">Wedding</p>
+                    <p class="border-2 text-gray-300 border-gray-300 p-2 m-1 px-2 text-xs rounded-full">Corporate</p>
+                    <p class="border-2 text-gray-300 border-gray-300 p-2 m-1 px-2 text-sx rounded-full">Others</p>
+                   </div>
+
+                   <div>
+                    <input type="text" placeholder="Message..." class="flex justify-start text-center rounded-xl border-2 border-gray-300 w-104 mx-3 h-50"/>
+                   </div>
+                   <div class="flex px-3 mb-15 mt-4">
+                    <input type="checkbox" class="mx-2 my-1 cursor-pointer"/>
+                    <p class="text-sm text-gray-300">I'd like to receive exclusive offers and updates</p>
+                   </div>
+
+                   <button type="submit" class="w-104 mx-3 rounded-full py-1 px-2 border-2 border-gray-300 text-gray-300 cursor-pointer">Sumbit</button>
+                </form>
+            </div>
+
+            <div class="grid grid-cols-2 gap-6 text-white absolute bottom-10 left-8">
+                <div class="text-sm space-y-">
+                    <h2 class="text-xl font-semibold">Location</h2>
+                    <p>Anantara Oceanfront Resort,</p>
+                    <p>123 Serenity Bay Road</p>
+                    <p>Koh Samui, Thailand 84320</p>
+                    <p class="my-3">Monday-Sunday | 08:00-22:00 <br/>(local time)</p>
+                </div>
+
+                <div class="text-sm space-y-1">
+                    <h2 class="text-xl font-semibold">Social Media</h2>
+                    <p>Instagram</p>
+                    <p>Linkedin</p>
+                    <p>Facebook</p>
+                    <p>Tiktok</p>
+                </div>
+
+                <div class="text-sm space-y-2">
+                    <h2 class="text-xl font-semibold">Email</h2>
+                    <p>stay@anantararesort.com</p>
+                </div>
+
+                <div class="text-sm space-y-2">
+                    <h2 class="text-xl font-semibold">Contact</h2>
+                    <p>+66 77 123 456</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

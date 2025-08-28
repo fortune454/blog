@@ -1,0 +1,60 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 800px;
+    margin:30px auto;
+    height: 80vh;
+    background: red;
+    padding:30px;
+    border-radius: 20px;
+    border: 2px solid black;
+}
+
+.header{
+    text-align: center;
+}
+
+.clss{
+
+}
+
+.form{
+    /* display: block; */
+    padding: 10px;
+    align-content : center;
+}
+
+label{
+    display: block;
+    font-size: larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding-bottom: 10px;
+
+}
+
+select{
+    width: 500px;
+    padding:5px;
+    font-size: medium;
+    color:lightslategray;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+button{
+    width: 400px;
+    display: block;
+    padding:5px;
+    margin:10px;
+    align-items: center;
+    border-radius: 20px;
+}
+
+button:hover{
+    background: skyblue;
+    cursor: pointer;
+}
